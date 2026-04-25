@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import UploadZone from "./components/UploadZone";
 import AlertPanel from "./components/AlertPanel";
 import Dashboard from "./components/Dashboard";
-
+//demo
 // Import Auth tools
 import { useAuth } from "./auth/AuthContext";
 import Login from "./auth/Login";
